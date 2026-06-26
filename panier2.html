@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Panier</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo">Tech <span>Shop</span></div>
+        <nav>
+            <a href="index.html">Acceuil</a>
+            <a href="catalogue.html">Catalogue 01</a>
+            <a href="catalogue2.html">Catalogue 02</a>
+            <a href="panier.html">Panier 1 (0)</a>
+            <a href="panier2.html">Panier 2 (0)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Votre panier</h1>
+            <p>Vérifiez vos articles avant de passer à la commande.</p>
+        </section>
+
+        <section class="panier">
+            <div class="liste-panier">
+                <article class="ligne-panier">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60" alt="Casque audio sans fil">
+                    <div class="détails-article">
+                        <h2>Casque Audio Studio X</h2>
+                        <p>Couleur noire, connexion Bluetooth.</p>
+                        <button class="btn-text">Supprimer</button>
+                    </div>
+                    <div class="Quantité">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                    <p class="prix">119,99 €</p>
+                </article>
+
+                <article class="ligne-panier">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60" alt="Montre connectée grise">
+                    <div class="détails-article">
+                        <h2>Montre FitTrack Pro</h2>
+                        <p>Bracelet gris, suivi santé et sport.</p>
+                        <button class="btn-text">Supprimer</button>
+                    </div>
+                    <div class="Quantité">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                    <p class="prix">89,50 €</p>
+                </article>
+            </div>
+
+            <aside class="resume-panier">
+                <h2>Résumé</h2>
+                <div class="ligne-resume">
+                    <span>Sous-total</span>
+                    <strong>209,49 €</strong>
+                </div>
+                <div class="ligne-resume">
+                    <span>Livraison</span>
+                    <strong>Gratuite</strong>
+                </div>
+                <div class="ligne resume total">
+                    <span>Total</span>
+                    <strong>209,49 €</strong>
+                </div>
+                <button class="btn-achat">Commander</button>
+                <a href="catalogue2.html" class="continue-link">Continuer mes achats</a>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechShop. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
